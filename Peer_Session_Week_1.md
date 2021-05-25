@@ -18,7 +18,7 @@
 
 #### 태양님의 To-do list
 
--> discussions tab으로 이사!
+-> [discussion tab](https://github.com/bcaitech1/p4-dkt-team-ikyo/discussions/2)으로 이사!
 
 1. 문제에 대한 정답 비율 feature 추가
 2. KnowledgeTag별 정답 비율
