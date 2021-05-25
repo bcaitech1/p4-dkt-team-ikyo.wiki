@@ -1,1 +1,1 @@
-Welcome to the p4-dkt-p4-dkt-team-ikyo wiki!
+Welcome to the p4-dkt-team-ikyo wiki!
