@@ -93,30 +93,11 @@
 
 ### 대회 토크
 
-- 재희 : 제출 중 최고 성능 낸 파라미터 공유
-  - max_seq_length : 25
-  - hidden_dim : 256 
-  - n_layers : 3 
-  - lr : 0.00005 
-  - optimizer : adamp
-- 현규
-  - baseline 공부
-- 종헌
-  - baseline 공부
-  - casual convolution model 구현, 실험
-- 태양
-  - baseline 실행 
-  - parameter 변경  
-    - split data 0.9 일때 0.7252
+| 현규 | 종헌                                                   | 재희                                                         | 태양                                                         | 익효                                                        | 수지                                                         |
+| ------------- | ------------------------------------------------------ | ------------------------------------------------------------ | ------------------------------------------------------------ | ----------------------------------------------------------- | ------------------------------------------------------------ |
+| baseline 공부 | baseline 공부<br />casual convolution model 구현, 실험 | max_seq_length : 25 <br />hidden_dim : 256  <br />n_layers : 3  <br />lr : 0.00005  <br />optimizer : adamp | baseline 실행 <br />parameter 변경  <br />split data 0.9 일때 0.7252 | add feature 수정 <br />추가된 feature를 이용하여 학습(bert) | useful settings 게시판 정리<br />dkt 게시판 정리 + PCA 공부<br />익효님 add_features.ipynb 공부 |
 
-- 익효
-  - add feature 수정 
-  - 추가된 feature를 이용하여 학습(bert)
 
-- 수지
-  - useful settings 게시판 정리
-  - dkt 게시판 정리 + PCA 공부
-  - 익효님 add_features.ipynb 공부
 #### 제출횟수 나눠 가지기!
 
 - (어느 정도의 성능이 나올때까지) 인당 1개를 나눠가지되, 나머지 4개는 그날 그날 분배!
